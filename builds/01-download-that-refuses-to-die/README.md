@@ -15,13 +15,23 @@ Everyone has lost a download at 97%. This build is the fix, written one communit
 ```python
 import urllib.request
 
-URL = "https://example.com/big-file.zip"
+URL = "https://github.com/buya25/your-move-builds/releases/download/test-assets/test-file-10mb.bin"
 
 data = urllib.request.urlopen(URL).read()
 
-with open("big-file.zip", "wb") as f:
+with open("test-file-10mb.bin", "wb") as f:
     f.write(data)
 ```
+
+## ▶ Try it now
+
+A real 10 MB test file lives on this repo's Releases page, so you can run every version against the exact same file:
+
+1. Download the test file once: https://github.com/buya25/your-move-builds/releases/download/test-assets/test-file-10mb.bin
+2. Or just run `download.py` as-is — v0.1 already points at that URL.
+3. SHA-256 of the test file: `79c1a8bdf05fd0a8328c82fbcac92c994eb0af7f182cbce7d2370ff17de1b3ed` (you will need this at Move 4).
+
+Run v0.1 and watch it load the whole file into memory with no progress. Then make Move 1 beat it.
 
 ## 🎯 CURRENT GAP — MOVE 1
 
