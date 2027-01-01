@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Downloads produced by the builds (test artefacts)
+*.zip
+*.part
+downloads/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+
+
+
+
+
+
+
+
+
+
